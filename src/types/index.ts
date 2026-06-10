@@ -56,6 +56,8 @@ export type RecipeUpdate = Partial<RecipeInput>;
 export interface ListFilters {
   category?: RecipeCategory;
   tag?: string;
+  difficulty?: Difficulty;
+  maxPrepTime?: number;
 }
 
 export interface TagCount {
@@ -166,6 +168,8 @@ export interface TagAnswer {
 export interface ListCommandOptions {
   category?: string;
   tag?: string;
+  difficulty?: string;
+  'max-prep-time'?: string;
 }
 
 export interface ExportCommandOptions {

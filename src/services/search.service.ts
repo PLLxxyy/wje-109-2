@@ -35,7 +35,9 @@ export class SearchService {
     return recipes.filter((recipe) => {
       const categoryMatched = filters.category ? recipe.category === filters.category : true;
       const tagMatched = filters.tag ? recipe.tags.some((tag) => normalize(tag) === normalize(filters.tag ?? '')) : true;
-      return categoryMatched && tagMatched;
+      const difficultyMatched = filters.difficulty ? recipe.difficulty === filters.difficulty : true;
+      const prepTimeMatched = filters.maxPrepTime !== undefined ? recipe.prepTime <= filters.maxPrepTime : true;
+      return categoryMatched && tagMatched && difficultyMatched && prepTimeMatched;
     });
   }
 
