@@ -49,8 +49,8 @@ export async function runListCommand(options: ListCommandOptions = {}): Promise<
     filters.difficulty = parseDifficulty(options.difficulty);
   }
 
-  if (options['max-prep-time']) {
-    filters.maxPrepTime = parseMaxPrepTime(options['max-prep-time']);
+  if (options.maxPrepTime) {
+    filters.maxPrepTime = parseMaxPrepTime(options.maxPrepTime);
   }
 
   const recipes = await recipeService.listRecipes();

@@ -169,7 +169,7 @@ export interface ListCommandOptions {
   category?: string;
   tag?: string;
   difficulty?: string;
-  'max-prep-time'?: string;
+  maxPrepTime?: string;
 }
 
 export interface ExportCommandOptions {
