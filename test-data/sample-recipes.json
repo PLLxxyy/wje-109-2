@@ -1,0 +1,316 @@
+[
+  {
+    "id": "sample-tomato-eggs",
+    "title": "番茄炒蛋",
+    "description": "经典家常菜，简单易做，酸甜开胃。",
+    "category": "main_dish",
+    "tags": [
+      "快手菜",
+      "家常菜",
+      "新手友好"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "盐",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "糖",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "葱花",
+        "amount": 0,
+        "unit": "适量"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "鸡蛋打散加少许盐搅匀",
+      "番茄切块",
+      "热锅凉油炒鸡蛋盛出",
+      "锅中加油炒番茄出汁",
+      "加糖盐调味",
+      "倒回鸡蛋翻炒均匀",
+      "撒葱花出锅"
+    ],
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "easy",
+    "createdAt": "2026-01-01T08:00:00.000Z",
+    "updatedAt": "2026-01-01T08:00:00.000Z"
+  },
+  {
+    "id": "sample-braised-pork",
+    "title": "红烧肉",
+    "description": "色泽红亮的经典硬菜，肥而不腻。",
+    "category": "main_dish",
+    "tags": [
+      "经典菜",
+      "硬菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "amount": 500,
+        "unit": "克"
+      },
+      {
+        "name": "冰糖",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 30,
+        "unit": "毫升"
+      },
+      {
+        "name": "老抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 30,
+        "unit": "毫升"
+      },
+      {
+        "name": "八角",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "桂皮",
+        "amount": 1,
+        "unit": "小段"
+      },
+      {
+        "name": "姜",
+        "amount": 3,
+        "unit": "片"
+      },
+      {
+        "name": "葱",
+        "amount": 2,
+        "unit": "段"
+      }
+    ],
+    "steps": [
+      "五花肉切块焯水",
+      "锅中少油炒冰糖至焦糖色",
+      "放入肉块翻炒上色",
+      "加料酒生抽老抽",
+      "加热水没过肉",
+      "放八角桂皮姜葱",
+      "大火烧开转小火炖60分钟",
+      "大火收汁"
+    ],
+    "prepTime": 15,
+    "cookTime": 90,
+    "servings": 4,
+    "difficulty": "hard",
+    "createdAt": "2026-01-01T08:10:00.000Z",
+    "updatedAt": "2026-01-01T08:10:00.000Z"
+  },
+  {
+    "id": "sample-tiramisu",
+    "title": "提拉米苏",
+    "description": "无需烤箱的意式甜点，咖啡香浓。",
+    "category": "dessert",
+    "tags": [
+      "甜品",
+      "意式",
+      "免烤"
+    ],
+    "ingredients": [
+      {
+        "name": "马斯卡彭奶酪",
+        "amount": 250,
+        "unit": "克"
+      },
+      {
+        "name": "淡奶油",
+        "amount": 200,
+        "unit": "毫升"
+      },
+      {
+        "name": "手指饼干",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "浓缩咖啡",
+        "amount": 150,
+        "unit": "毫升"
+      },
+      {
+        "name": "蛋黄",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "细砂糖",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "可可粉",
+        "amount": 0,
+        "unit": "适量"
+      }
+    ],
+    "steps": [
+      "蛋黄加糖隔水加热打发",
+      "混合马斯卡彭奶酪搅拌顺滑",
+      "淡奶油打至六分发拌入",
+      "手指饼干蘸咖啡铺底层",
+      "铺一层奶酪糊",
+      "重复铺层",
+      "冷藏4小时以上",
+      "食用前撒可可粉"
+    ],
+    "prepTime": 30,
+    "cookTime": 0,
+    "servings": 6,
+    "difficulty": "medium",
+    "createdAt": "2026-01-01T08:20:00.000Z",
+    "updatedAt": "2026-01-01T08:20:00.000Z"
+  },
+  {
+    "id": "sample-mango-pomelo-sago",
+    "title": "杨枝甘露",
+    "description": "芒果、西柚和椰奶组合成的清爽港式甜品饮品。",
+    "category": "drink",
+    "tags": [
+      "港式甜品",
+      "夏日饮品",
+      "芒果"
+    ],
+    "ingredients": [
+      {
+        "name": "芒果",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "西柚",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "椰浆",
+        "amount": 200,
+        "unit": "毫升"
+      },
+      {
+        "name": "牛奶",
+        "amount": 100,
+        "unit": "毫升"
+      },
+      {
+        "name": "西米",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "细砂糖",
+        "amount": 20,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "西米煮至透明过冷水备用",
+      "芒果取肉打成泥",
+      "西柚剥出果肉",
+      "椰浆加牛奶加糖混合",
+      "芒果泥倒入杯底",
+      "加西米",
+      "倒入椰奶",
+      "顶部放芒果丁和西柚果肉"
+    ],
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "easy",
+    "createdAt": "2026-01-01T08:30:00.000Z",
+    "updatedAt": "2026-01-01T08:30:00.000Z"
+  },
+  {
+    "id": "sample-caesar-salad",
+    "title": "凯撒沙拉",
+    "description": "清爽轻食沙拉，适合作为前菜或简餐。",
+    "category": "appetizer",
+    "tags": [
+      "减脂",
+      "西餐",
+      "快手菜",
+      "素食（可选）"
+    ],
+    "ingredients": [
+      {
+        "name": "罗马生菜",
+        "amount": 1,
+        "unit": "棵"
+      },
+      {
+        "name": "面包丁",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "帕玛森芝士",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "凯撒酱",
+        "amount": 30,
+        "unit": "毫升"
+      },
+      {
+        "name": "培根",
+        "amount": 2,
+        "unit": "片（可选）"
+      },
+      {
+        "name": "黑胡椒",
+        "amount": 0,
+        "unit": "适量"
+      }
+    ],
+    "steps": [
+      "生菜洗净沥干撕小块",
+      "培根煎脆切碎",
+      "面包丁烤至金黄",
+      "生菜铺盘",
+      "淋凯撒酱拌匀",
+      "撒面包丁培根芝士碎",
+      "磨黑胡椒"
+    ],
+    "prepTime": 10,
+    "cookTime": 5,
+    "servings": 2,
+    "difficulty": "easy",
+    "createdAt": "2026-01-01T08:40:00.000Z",
+    "updatedAt": "2026-01-01T08:40:00.000Z"
+  }
+]

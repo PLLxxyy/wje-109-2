@@ -1,0 +1,36 @@
+{
+  "name": "wjerecipecli",
+  "version": "1.0.0",
+  "description": "CLI食谱管理器",
+  "main": "dist/bin/recipe.js",
+  "bin": {
+    "recipe": "./dist/bin/recipe.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "postbuild": "node -e \"const fs=require('fs');const p='dist/bin/recipe.js';const s=fs.readFileSync(p,'utf8').replace(/^#!\\/usr\\/bin\\/env ts-node/,'#!/usr/bin/env node');fs.writeFileSync(p,s);fs.chmodSync(p,0o755);\"",
+    "dev": "ts-node bin/recipe.ts",
+    "start": "node dist/bin/recipe.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "recipe",
+    "cli",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "marked": "^9.1.6",
+    "nanoid": "^3.3.7"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.11",
+    "@types/node": "^20.11.30",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
